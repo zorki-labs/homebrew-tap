@@ -3,8 +3,8 @@ require "English"
 class Zorki < Formula
   desc "Inspect Agent Skills, scripts, and MCP configurations"
   homepage "https://github.com/zorki-labs/zorki"
-  url "https://github.com/zorki-labs/zorki/releases/download/v0.1.0/zorki-0.1.0-source.tar.gz"
-  sha256 "7004d57dcd6f97225529903990396eb8e5e77c7e8cce9549819630e541c3675b"
+  url "https://github.com/zorki-labs/zorki/releases/download/v0.1.1/zorki-0.1.1-source.tar.gz"
+  sha256 "0e79658434e394c62875aad3615fddde02ac8f4c02755138b5a870e601543ba3"
   license "Apache-2.0"
 
   on_macos do
@@ -13,12 +13,12 @@ class Zorki < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/zorki-labs/zorki/releases/download/v0.1.0/zorki-0.1.0-linux-arm64.tar.gz"
-      sha256 "093e013a182275673d739b230bc82d9d8d5362de0336a34365fb581ef1ab2292"
+      url "https://github.com/zorki-labs/zorki/releases/download/v0.1.1/zorki-0.1.1-linux-arm64.tar.gz"
+      sha256 "390c1f9e654a9e2d041c41e745e8c36638102982224dde23e48f084a7b35d819"
     end
     on_intel do
-      url "https://github.com/zorki-labs/zorki/releases/download/v0.1.0/zorki-0.1.0-linux-amd64.tar.gz"
-      sha256 "640e4c34baac3c5195cd5452e88c7d65d163219c0c94f278ed44ec810a292eb5"
+      url "https://github.com/zorki-labs/zorki/releases/download/v0.1.1/zorki-0.1.1-linux-amd64.tar.gz"
+      sha256 "c0f04512646568730f2310d4c6366a4060f0371caefc526cd3276b8d4311fa8c"
     end
   end
 

@@ -28,4 +28,4 @@ brew uninstall zorki-labs/tap/zorki
 Saved baselines stay on disk when you uninstall.
 
 - [Zorki project and user guides](https://github.com/zorki-labs/zorki)
-- [Zorki v0.1.0 release and downloads](https://github.com/zorki-labs/zorki/releases/tag/v0.1.0)
+- [Zorki v0.1.1 release and downloads](https://github.com/zorki-labs/zorki/releases/tag/v0.1.1)
